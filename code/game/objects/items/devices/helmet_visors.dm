@@ -555,7 +555,7 @@
 /obj/item/device/helmet_visor/sight/activate_visor(obj/item/clothing/head/helmet/marine/attached_helmet, mob/living/carbon/human/user)
 	. = ..()
 
-	user.client.color = "#E0FFFF" ///SOUL
+	user.client.color = "#E0FFFF" ///SOULL
 	user.overlay_fullscreen("optic", /atom/movable/screen/fullscreen/flash/noise/nvg)
 	ADD_TRAIT(user, TRAIT_HUD_SIGHT, src)
 
